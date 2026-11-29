@@ -1,0 +1,11 @@
+# ScrcpyForAndroid v0.7.2 — Global profile "All Parameters"
+# Codec: H.264 (AVC). Do not use H.265/HEVC on TOX3.
+#
+# Paste these into the app, or keep as the reference for the saved Global profile.
+# crop format is W:H:X:Y (width:height:left-offset:top-offset).
+
+video_bit_rate=6000000
+audio=false
+max_size=1280
+max_fps=60
+crop=1600:1600:232:304
